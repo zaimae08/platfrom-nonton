@@ -1,0 +1,23 @@
+# Dependencies
+**/node_modules
+
+# Build
+**/dist
+**/build
+
+# Flutter
+**/.dart_tool
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# IDE
+**/.idea
+**/.vscode
+
+# AI tools
+**/.claude
+**/.windsurf
+**/.agents
+
+# Environment
+**/.env
